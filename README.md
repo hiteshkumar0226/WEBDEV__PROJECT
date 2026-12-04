@@ -1,7 +1,9 @@
 # Atelier Supply — Studio Hardware Marketplace & Order Fulfillment Platform
 
 **Web Development 3 — Capstone Project**
-
+{ NAME - HITESH KUMAR
+  ROLL- 2501010133  }
+  ( Deploy link - https://ateliersu.netlify.app) 
 Atelier Supply is a complete, industry-oriented full-stack multi-vendor e-commerce and order fulfillment platform built with React, TypeScript, Tailwind CSS, Node.js, and Express, with full serverless deployment support for Netlify.
 
 ---
